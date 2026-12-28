@@ -8,6 +8,8 @@ import Courses from './pages/Courses';
 import CourseDetail from './pages/CourseDetail';
 import Exam from './pages/Exam';
 import ExamResult from './pages/ExamResult';
+import Students from './pages/Students';
+import Completed from './pages/Completed';
 
 export default function App() {
   return (
@@ -22,6 +24,8 @@ export default function App() {
             <Route path="/courses/:id" element={<CourseDetail />} />
             <Route path="/courses/:id/exam" element={<Exam />} />
             <Route path="/courses/:id/exam/result" element={<ExamResult />} />
+            <Route path="/students" element={<Students />} />
+            <Route path="/completed" element={<Completed />} />
           </Route>
         </Routes>
       </BrowserRouter>

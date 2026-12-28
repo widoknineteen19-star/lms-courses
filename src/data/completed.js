@@ -1,0 +1,17 @@
+export const defaultCompleted = [
+  { id: 1, student: 'Andi Pratama', course: 'HTML', score: 90, date: '2025-11-02', status: 'Lulus' },
+  { id: 2, student: 'Budi Santoso', course: 'CSS', score: 85, date: '2025-11-05', status: 'Lulus' },
+  { id: 3, student: 'Citra Dewi', course: 'HTML', score: 100, date: '2025-10-28', status: 'Lulus' },
+  { id: 4, student: 'Dian Kusuma', course: 'PHP', score: 70, date: '2025-11-10', status: 'Lulus' },
+  { id: 5, student: 'Fitri Handayani', course: 'Golang', score: 78, date: '2025-11-12', status: 'Lulus' },
+  { id: 6, student: 'Hana Putri', course: 'HTML', score: 95, date: '2025-10-20', status: 'Lulus' },
+  { id: 7, student: 'Hana Putri', course: 'CSS', score: 88, date: '2025-10-25', status: 'Lulus' },
+  { id: 8, student: 'Irfan Maulana', course: 'HTML', score: 60, date: '2025-11-08', status: 'Lulus' },
+  { id: 9, student: 'Kartika Sari', course: 'CSS', score: 92, date: '2025-09-15', status: 'Lulus' },
+  { id: 10, student: 'Kartika Sari', course: 'PHP', score: 80, date: '2025-09-22', status: 'Lulus' },
+  { id: 11, student: 'Budi Santoso', course: 'HTML', score: 75, date: '2025-10-12', status: 'Lulus' },
+  { id: 12, student: 'Andi Pratama', course: 'CSS', score: 55, date: '2025-11-15', status: 'Tidak Lulus' },
+  { id: 13, student: 'Gilang Ramadhan', course: 'HTML', score: 40, date: '2025-11-18', status: 'Tidak Lulus' },
+  { id: 14, student: 'Lukman Hakim', course: 'Golang', score: 82, date: '2025-11-01', status: 'Lulus' },
+  { id: 15, student: 'Citra Dewi', course: 'CSS', score: 98, date: '2025-11-03', status: 'Lulus' },
+];

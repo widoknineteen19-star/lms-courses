@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 
 export default function Dashboard() {
@@ -11,7 +12,7 @@ export default function Dashboard() {
       </div>
 
       <div className="stats-grid">
-        <div className="stat-card">
+        <Link to="/courses" className="stat-card">
           <div className="stat-icon">
             <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path
@@ -26,9 +27,9 @@ export default function Dashboard() {
             <h3>60</h3>
             <p>Courses</p>
           </div>
-        </div>
+        </Link>
 
-        <div className="stat-card">
+        <Link to="/students" className="stat-card">
           <div className="stat-icon">
             <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path
@@ -43,9 +44,9 @@ export default function Dashboard() {
             <h3>{isAdmin ? '72' : '12'}</h3>
             <p>Students</p>
           </div>
-        </div>
+        </Link>
 
-        <div className="stat-card">
+        <Link to="/completed" className="stat-card">
           <div className="stat-icon">
             <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path
@@ -60,7 +61,7 @@ export default function Dashboard() {
             <h3>{isAdmin ? '486' : '28'}</h3>
             <p>Completed</p>
           </div>
-        </div>
+        </Link>
       </div>
 
       <div className="info-card">
