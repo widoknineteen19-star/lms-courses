@@ -27,7 +27,19 @@
 
 body {
   font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-  background: var(--bg-dark);
+  background: #0a0a0c;
+  background-image:
+    /* soft education icon pattern (open book) */
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='%23f5b800' stroke-width='1.2' opacity='0.07'%3E%3Cpath d='M30 40c0 0 15-8 30-8s30 8 30 8v40c0 0-15-8-30-8s-30 8-30 8V40z'/%3E%3Cpath d='M60 32v40'/%3E%3C/g%3E%3C/svg%3E"),
+    /* graduation cap pattern */
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'%3E%3Cg fill='none' stroke='%23f5b800' stroke-width='1.1' opacity='0.05'%3E%3Cpath d='M80 45 L130 65 L80 85 L30 65 Z'/%3E%3Cpath d='M50 72 v18 c0 8 13 14 30 14s30-6 30-14V72'/%3E%3Cpath d='M130 65 v20'/%3E%3Ccircle cx='130' cy='88' r='3' fill='%23f5b800' opacity='0.4'/%3E%3C/g%3E%3C/svg%3E"),
+    radial-gradient(ellipse 80% 60% at 10% 0%, rgba(245, 184, 0, 0.14) 0%, transparent 55%),
+    radial-gradient(ellipse 70% 50% at 90% 10%, rgba(245, 184, 0, 0.08) 0%, transparent 50%),
+    radial-gradient(ellipse 60% 40% at 50% 100%, rgba(30, 58, 95, 0.28) 0%, transparent 55%),
+    linear-gradient(180deg, #0c0c0e 0%, #0a0a0c 40%, #08080a 100%);
+  background-size: 120px 120px, 160px 160px, auto, auto, auto, auto;
+  background-position: 0 0, 40px 60px, 0 0, 0 0, 0 0, 0 0;
+  background-attachment: fixed;
   color: var(--text-primary);
   min-height: 100vh;
   line-height: 1.5;
@@ -55,8 +67,47 @@ input, textarea, select {
   display: flex;
   align-items: center;
   justify-content: center;
-  background: var(--bg-dark);
+  background: #0a0a0c;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140' viewBox='0 0 140 140'%3E%3Cg fill='none' stroke='%23f5b800' stroke-width='1.3' opacity='0.09'%3E%3Cpath d='M35 45c0 0 18-10 35-10s35 10 35 10v45c0 0-18-10-35-10s-35 10-35 10V45z'/%3E%3Cpath d='M70 35v45'/%3E%3C/g%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cg fill='none' stroke='%23f5b800' stroke-width='1.2' opacity='0.06'%3E%3Cpath d='M90 50 L145 72 L90 94 L35 72 Z'/%3E%3Cpath d='M55 80 v22 c0 10 15 16 35 16s35-6 35-16V80'/%3E%3C/g%3E%3C/svg%3E"),
+    radial-gradient(ellipse 90% 70% at 50% -10%, rgba(245, 184, 0, 0.2) 0%, transparent 55%),
+    radial-gradient(ellipse 50% 40% at 0% 80%, rgba(245, 184, 0, 0.07) 0%, transparent 50%),
+    radial-gradient(ellipse 50% 40% at 100% 70%, rgba(30, 58, 95, 0.22) 0%, transparent 50%),
+    linear-gradient(165deg, #0c0c0e 0%, #0a0a0c 50%, #08080a 100%);
+  background-size: 140px 140px, 180px 180px, auto, auto, auto, auto;
+  background-position: 0 0, 50px 70px, 0 0, 0 0, 0 0, 0 0;
+  background-attachment: fixed;
   padding: 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+.auth-page::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.015) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.015) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse 70% 60% at 50% 40%, black 20%, transparent 70%);
+  pointer-events: none;
+}
+
+/* floating education decorations on login */
+.auth-page::after {
+  content: '';
+  position: absolute;
+  width: 280px;
+  height: 280px;
+  right: -40px;
+  bottom: -40px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Cg fill='none' stroke='%23f5b800' stroke-width='2' opacity='0.12'%3E%3Cpath d='M40 60c0 0 30-18 60-18s60 18 60 18v70c0 0-30-18-60-18s-60 18-60 18V60z'/%3E%3Cpath d='M100 42v70'/%3E%3Cpath d='M55 95h30M55 110h40M55 125h25' stroke-width='1.5' opacity='0.5'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: contain;
+  background-repeat: no-repeat;
+  pointer-events: none;
+  opacity: 0.9;
 }
 
 .auth-card {
@@ -142,7 +193,9 @@ input, textarea, select {
 /* Sidebar */
 .sidebar {
   width: var(--sidebar-width);
-  background: var(--bg-sidebar);
+  background: rgba(13, 13, 13, 0.92);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
   border-right: 1px solid var(--border);
   display: flex;
   flex-direction: column;
@@ -222,12 +275,20 @@ input, textarea, select {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+  background: transparent;
+}
+
+.page-content {
+  position: relative;
+  z-index: 1;
 }
 
 /* Top bar */
 .topbar {
   height: 64px;
-  background: var(--bg-card);
+  background: rgba(26, 26, 26, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--border);
   display: flex;
   align-items: center;
